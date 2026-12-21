@@ -1,0 +1,15 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist/",
+    "rootDir": ".",
+    "lib": [
+      "ES2026"
+    ]
+  },
+  "include": [
+    "./integration",
+    "./unit",
+    "../src/shacl-engine.d.ts"
+  ]
+}

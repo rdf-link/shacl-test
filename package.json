@@ -1,0 +1,69 @@
+{
+  "name": "@rdf-link/shacl-test",
+  "version": "0.0.0",
+  "description": "RDF Link SHACL test runner",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/mod.d.ts",
+      "default": "./dist/mod.js"
+    }
+  },
+  "bin": {
+    "shacl-test": "dist/cli.js"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "src"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rdf-link/shacl-test.git"
+  },
+  "scripts": {
+    "start": "tsc --watch",
+    "test": "tsc && tsc -p test && node --test \"test/dist/**/*.test.js\""
+  },
+  "keywords": [
+    "shacl",
+    "test-suite",
+    "test-runner",
+    "cli",
+    "manifest",
+    "validation",
+    "conformance",
+    "rdf",
+    "rdfjs"
+  ],
+  "contributors": [
+    "Matthieu Bosquet (https://github.com/matthieubosquet)"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@rdf-link/object": "^0.2.0",
+    "@rdf-link/vocabulary": "^0.11.0",
+    "@rdfjs/types": "^2",
+    "n3": "^2"
+  },
+  "peerDependencies": {
+    "shacl-engine": "^1"
+  },
+  "peerDependenciesMeta": {
+    "shacl-engine": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/n3": "^1",
+    "@types/node": "^26",
+    "shacl-engine": "^1",
+    "typescript": "^7"
+  },
+  "engines": {
+    "node": ">=26.0.0"
+  }
+}

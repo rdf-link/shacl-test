@@ -1,6 +1,6 @@
 {
   "name": "@rdf-link/shacl-test",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "RDF Link SHACL test runner",
   "type": "module",
   "exports": {

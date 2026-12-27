@@ -4,8 +4,21 @@ on:
   push:
     branches:
       - "**"
+  workflow_call:
 
 jobs:
+  code-analysis:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: javascript
+          queries: security-and-quality
+      - uses: github/codeql-action/analyze@v4
   audit:
     runs-on: ubuntu-latest
     steps:

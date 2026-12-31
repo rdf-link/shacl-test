@@ -45,7 +45,7 @@
   "license": "MIT",
   "dependencies": {
     "@rdf-link/object": "^0.2.0",
-    "@rdf-link/vocabulary": "^0.11.0",
+    "@rdf-link/vocabulary": "^0.18.0",
     "@rdfjs/types": "^2",
     "n3": "^2"
   },
